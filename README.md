@@ -2,9 +2,9 @@
 
 <div align="center">
   
-  ![Profile Views](https://komarev.com/ghpvc/?username=Rajendra5A&color=blueviolet)
-  [![GitHub followers](https://img.shields.io/github/followers/Rajendra5A?label=Follow&style=social)](https://github.com/Rajendra5A)
-  [![Twitter Follow](https://img.shields.io/twitter/follow/Rajendra5A?style=social)](https://twitter.com/Rajendra5A)
+  ![Profile Views](https://komarev.com/ghpvc/?username=Rajendrasingh227&color=blueviolet)
+  [![GitHub followers](https://img.shields.io/github/followers/Rajendrasingh227?label=Follow&style=social)](https://github.com/Rajendrasingh227)
+  [![Twitter Follow](https://img.shields.io/twitter/follow/Rajendrasingh227?style=social)](https://twitter.com/Rajendrasingh227)
 
 </div>
 
@@ -60,9 +60,9 @@ I'm a passionate **Full Stack Developer** and **E-Commerce Specialist** with exp
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rajendra5A&theme=tokyonight&show_icons=true&hide_border=true)
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rajendrasingh227&theme=tokyonight&show_icons=true&hide_border=true)
   
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rajendra5A&theme=tokyonight&hide_border=true&layout=compact)
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rajendrasingh227&theme=tokyonight&hide_border=true&layout=compact)
 
 </div>
 
@@ -87,7 +87,7 @@ A full-stack e-commerce platform built with modern technologies featuring:
   - 📱 Fully responsive design
   - 🎨 Premium gold/amber color scheme
 
-**Repository:** [Raghu Verse](https://github.com/Rajendra5A/raghu-verse)  
+**Repository:** [Raghu Verse](https://github.com/Rajendrasingh227/raghu-verse)  
 **Live Demo:** [raghu-shop-uunn4o4e.manus.space](https://raghu-shop-uunn4o4e.manus.space)
 
 ---
@@ -156,10 +156,10 @@ I'm always interested in:
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajendra5a)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Rajendra5A)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajendrasingh227)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Rajendrasingh227)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://raghu-shop-uunn4o4e.manus.space)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rajendra5A)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rajendrasingh227)
 
 </div>
 
